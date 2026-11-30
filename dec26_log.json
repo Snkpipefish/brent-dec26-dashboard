@@ -4797,5 +4797,67 @@
     "front_jun": 12.52,
     "front_dec27": 18.39,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-11-30T21:41:40Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 90.31,
+    "skilling_asof": "2026-11-26T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 91.8,
+    "dated_brent_asof": "2026-11-24",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 22.3,
+    "brent_dubai_period": "2026M10",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 2.6,
+      "unit": "mb/d",
+      "source": "europesays.com",
+      "date": "2026-11-28T22:51:31+00:00",
+      "age_days": 2,
+      "sentence": "That represents a partial recovery from the week ending November 11, when Kpler measured 8.26 mbd — comprising 5.66 mbd of direct strait transit and 2.60 mbd routed through Gulf of Oman STS operations, per a Kpler briefing reported by hormuz.now on November 13.",
+      "url": "https://www.europesays.com/3407773/"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 202); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.15,
+    "dec27_price": 77.24,
+    "front_code": "CBF27",
+    "front_price": null,
+    "m1_m2": null,
+    "front_dec": null,
+    "front_jun": null,
+    "front_dec27": null,
+    "suspect_stale": false
   }
 ]
