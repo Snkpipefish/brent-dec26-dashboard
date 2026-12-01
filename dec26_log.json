@@ -4859,5 +4859,67 @@
     "front_jun": null,
     "front_dec27": null,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-01T19:46:49Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 89.89,
+    "skilling_asof": "2026-11-29T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 91.8,
+    "dated_brent_asof": "2026-11-24",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 22.3,
+    "brent_dubai_period": "2026M10",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 5.04,
+      "unit": "mb/d",
+      "source": "europesays.com",
+      "date": "2026-11-28T14:03:07+00:00",
+      "age_days": 3,
+      "sentence": "The shift came as oil shipments through the Strait of Hormuz increased, even as Iranian attacks on tankers intensified.Energy analytics firm Kpler estimates show that India imported 5.04 million barrels per day (mbd) between November 1 and 26.",
+      "url": "https://www.europesays.com/3406981/"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 202); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 86.35,
+    "dec27_price": 79.32,
+    "front_code": "CBG27",
+    "front_price": 94.6,
+    "m1_m2": 2.57,
+    "front_dec": null,
+    "front_jun": 8.25,
+    "front_dec27": 15.28,
+    "suspect_stale": false
   }
 ]
