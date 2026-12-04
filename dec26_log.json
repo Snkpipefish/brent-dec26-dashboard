@@ -5045,5 +5045,67 @@
     "front_jun": 8.05,
     "front_dec27": 14.77,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-04T21:21:42Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 91.87,
+    "skilling_asof": "2026-12-02T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 98.28,
+    "dated_brent_asof": "2026-12-01",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 5.1,
+    "brent_dubai_period": "2026M11",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": 2.0,
+      "unit": "mb/d",
+      "source": "discoveryalert.com",
+      "date": "2026-12-04T20:58:22+00:00",
+      "age_days": 0,
+      "sentence": "Metric Figure Source/Date Iranian exports, March About 2 million b/d Reuters citing Kpler, Vortexa Iranian exports, July About 740,000 b/d Reuters citing Kpler, Vortexa Iranian exports, August 220,000-255,000 b/d Reuters citing Kpler, Vortexa China-bound crude, July / August 823,000 b/d / 534,000 b/d Reuters, 1 Se",
+      "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/"
+    },
+    "hormuz_flows": {
+      "value": 2.6,
+      "unit": "mb/d",
+      "source": "europesays.com",
+      "date": "2026-11-28T22:51:31+00:00",
+      "age_days": 6,
+      "sentence": "That represents a partial recovery from the week ending November 11, when Kpler measured 8.26 mbd — comprising 5.66 mbd of direct strait transit and 2.60 mbd routed through Gulf of Oman STS operations, per a Kpler briefing reported by hormuz.now on November 13.",
+      "url": "https://www.europesays.com/3407773/"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 202); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.21,
+    "dec27_price": 76.72,
+    "front_code": "CBG27",
+    "front_price": 91.54,
+    "m1_m2": 2.87,
+    "front_dec": null,
+    "front_jun": 8.33,
+    "front_dec27": 14.82,
+    "suspect_stale": false
   }
 ]
