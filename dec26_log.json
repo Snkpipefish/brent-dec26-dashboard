@@ -5169,5 +5169,67 @@
     "front_jun": 6.73,
     "front_dec27": 12.89,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-08T19:46:40Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 88.0,
+    "skilling_asof": "2026-12-06T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 98.28,
+    "dated_brent_asof": "2026-12-01",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 5.1,
+    "brent_dubai_period": "2026M11",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 9.9,
+      "unit": "mb/d",
+      "source": "english.ajel.sa",
+      "date": "2026-12-07T16:05:30.917Z",
+      "age_days": 1,
+      "sentence": "Kpler’s data indicates that about 40% of the region’s crude bypassed the Strait of Hormuz in September via alternative routes, including pipelines and maritime paths outside the strait, while around 60%—about 9.9 million barrels per day—still passed through Hormuz.",
+      "url": "https://english.ajel.sa/world/be6pbuhj1"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 202); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.56,
+    "dec27_price": 77.13,
+    "front_code": "CBG27",
+    "front_price": 90.79,
+    "m1_m2": 2.44,
+    "front_dec": null,
+    "front_jun": 7.23,
+    "front_dec27": 13.66,
+    "suspect_stale": false
   }
 ]
