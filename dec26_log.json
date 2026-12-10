@@ -5293,5 +5293,67 @@
     "front_jun": 6.2,
     "front_dec27": 12.63,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-10T19:46:39Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 88.46,
+    "skilling_asof": "2026-12-08T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 101.36,
+    "dated_brent_asof": "2026-12-08",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 5.1,
+    "brent_dubai_period": "2026M11",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": 5.6,
+      "unit": "$/bbl",
+      "source": "hellenicshippingnews.com",
+      "date": "2026-11-18T16:01:00Z",
+      "age_days": 22,
+      "sentence": "• Forties arb turns positive: Kpler’s Suezmax landed arbitrage into Ningbo improved from −$18/bbl on 16 October to +$5.60/bbl on 17 November.",
+      "url": "https://www.hellenicshippingnews.com/forties-arb-opens-east-as-freight-and-fob-diffs-fall/"
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 2.6,
+      "unit": "mb/d",
+      "source": "europesays.com",
+      "date": "2026-11-28T22:51:31+00:00",
+      "age_days": 12,
+      "sentence": "That represents a partial recovery from the week ending November 11, when Kpler measured 8.26 mbd — comprising 5.66 mbd of direct strait transit and 2.60 mbd routed through Gulf of Oman STS operations, per a Kpler briefing reported by hormuz.now on November 13.",
+      "url": "https://www.europesays.com/3407773/"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 202); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.93,
+    "dec27_price": 77.56,
+    "front_code": "CBG27",
+    "front_price": 90.13,
+    "m1_m2": 2.14,
+    "front_dec": null,
+    "front_jun": 6.2,
+    "front_dec27": 12.57,
+    "suspect_stale": false
   }
 ]
