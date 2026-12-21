@@ -4210,13 +4210,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 1,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4272,13 +4279,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 2,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 9.9,
@@ -4334,13 +4348,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 3,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4396,13 +4417,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 4,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4458,13 +4486,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 5,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 10.0,
@@ -4520,13 +4555,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 8,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4582,13 +4624,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 9,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4644,13 +4693,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 10,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 11.1,
@@ -4706,13 +4762,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 11,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -4768,13 +4831,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-11-15T21:26:35+00:00",
-      "age_days": 12,
-      "sentence": "What the tracking data shows According to Vortexa, Iran shipped roughly 2 million barrels per day (mb/d) earlier in 2026 .",
-      "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-11-15T21:26:35+00:00",
+        "url": "https://discoveryalert.com/analysis/iran-oil-exports-china-crude-gap-november-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": null,
@@ -5078,13 +5148,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-12-04T20:58:22+00:00",
-      "age_days": 0,
-      "sentence": "Metric Figure Source/Date Iranian exports, March About 2 million b/d Reuters citing Kpler, Vortexa Iranian exports, July About 740,000 b/d Reuters citing Kpler, Vortexa Iranian exports, August 220,000-255,000 b/d Reuters citing Kpler, Vortexa China-bound crude, July / August 823,000 b/d / 534,000 b/d Reuters, 1 Se",
-      "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-12-04T20:58:22+00:00",
+        "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 2.6,
@@ -5140,13 +5217,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-12-04T20:58:22+00:00",
-      "age_days": 3,
-      "sentence": "Metric Figure Source/Date Iranian exports, March About 2 million b/d Reuters citing Kpler, Vortexa Iranian exports, July About 740,000 b/d Reuters citing Kpler, Vortexa Iranian exports, August 220,000-255,000 b/d Reuters citing Kpler, Vortexa China-bound crude, July / August 823,000 b/d / 534,000 b/d Reuters, 1 Se",
-      "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-12-04T20:58:22+00:00",
+        "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 2.6,
@@ -5264,13 +5348,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-12-04T20:58:22+00:00",
-      "age_days": 5,
-      "sentence": "Metric Figure Source/Date Iranian exports, March About 2 million b/d Reuters citing Kpler, Vortexa Iranian exports, July About 740,000 b/d Reuters citing Kpler, Vortexa Iranian exports, August 220,000-255,000 b/d Reuters citing Kpler, Vortexa China-bound crude, July / August 823,000 b/d / 534,000 b/d Reuters, 1 Se",
-      "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-12-04T20:58:22+00:00",
+        "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 2.6,
@@ -5388,13 +5479,20 @@
       "url": null
     },
     "iran_loadings": {
-      "value": 2.0,
+      "value": null,
       "unit": "mb/d",
-      "source": "discoveryalert.com",
-      "date": "2026-12-04T20:58:22+00:00",
-      "age_days": 7,
-      "sentence": "Metric Figure Source/Date Iranian exports, March About 2 million b/d Reuters citing Kpler, Vortexa Iranian exports, July About 740,000 b/d Reuters citing Kpler, Vortexa Iranian exports, August 220,000-255,000 b/d Reuters citing Kpler, Vortexa China-bound crude, July / August 823,000 b/d / 534,000 b/d Reuters, 1 Se",
-      "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/"
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null,
+      "rejected": {
+        "value": 2.0,
+        "source": "discoveryalert.com",
+        "date": "2026-12-04T20:58:22+00:00",
+        "url": "https://discoveryalert.com/news/iran-oil-zombie-tankers-china-december-2026/",
+        "reason": "historisk tall (mars 2026) feilplukket som nå-tall; fjernet 2026-12-21"
+      }
     },
     "hormuz_flows": {
       "value": 2.6,
