@@ -5727,5 +5727,67 @@
     "front_jun": 7.38,
     "front_dec27": 14.31,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-21T19:46:50Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 87.94,
+    "skilling_asof": "2026-12-17T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 83.33,
+    "dated_brent_asof": "2026-12-15",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 5.1,
+    "brent_dubai_period": "2026M11",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 10.5,
+      "unit": "mb/d",
+      "source": "ctol.digital",
+      "date": "2026-12-16T19:20:41.060Z",
+      "age_days": 5,
+      "sentence": "Kpler data reported by Reuters on December 14 showed Hormuz flows slipping to 10.5 million barrels a day in December to date from 11.8 million in November, an 11% fall that may be revised.",
+      "url": "https://ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/"
+    },
+    "dec26_source": null,
+    "dec26_error": "barchart: statisk feilet (RuntimeError: HTTP 403); playwright feilet (ValueError: fant ingen numerisk lastPrice i HTML); oilprice: kontrakt CBZ26 ikke i stripen",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.75,
+    "dec27_price": 76.68,
+    "front_code": "CBG27",
+    "front_price": 90.57,
+    "m1_m2": 2.03,
+    "front_dec": null,
+    "front_jun": 6.82,
+    "front_dec27": 13.89,
+    "suspect_stale": false
   }
 ]
