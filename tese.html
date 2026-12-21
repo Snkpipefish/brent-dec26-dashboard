@@ -380,7 +380,8 @@
     rows.innerHTML = "<tr><td>Live-feeden er ikke tilgjengelig her (åpne via dashbordet/Pages).</td></tr>";
     return;
   }
-  var e = lastWith("dec26_price");
+  // Var lastWith("dec26_price") → hang fast på 29. okt 2026 da Dec-26 utløp. Jun-27 er signalet.
+  var e = lastWith("jun27_price");
   if (!e) { rows.innerHTML = "<tr><td>Ingen live data ennå.</td></tr>"; return; }
   var f = function (v, d) { return (v === null || v === undefined || isNaN(v)) ? "N/A" : "$" + Number(v).toFixed(d === undefined ? 2 : d); };
   var sg = function (v) { return (v === null || v === undefined || isNaN(v)) ? "N/A" : (v >= 0 ? "+" : "") + Number(v).toFixed(2); };
@@ -388,7 +389,7 @@
   document.getElementById("liveDate").textContent = "— auto, per " + String(e.ts || "").slice(0, 10);
   var bdm = lastWith("brent_dubai_monthly");
   var data = [
-    ["Dec-26 (CBZ26)", f(e.dec26_price)],
+    ["Dec-26 (CBZ26)", typeof e.dec26_price === "number" ? f(e.dec26_price) : "utløpt 30. okt 2026"],
     ["Jun-27 (CBM27)", f(pick("jun27_price"))],
     ["Dec-27 (CBZ27) – neste signal", f(pick("dec27_price"))],
     ["Front" + (e.front_code ? " (" + e.front_code + ")" : ""), f(e.front_price)],
@@ -414,7 +415,10 @@
     var decNow = e.dec26_price;
     var mNow = pick("m1_m2");
     var datedNow = pick("dated_brent");
-    var prem = (typeof datedNow === "number" && typeof e.front_price === "number") ? +(datedNow - e.front_price).toFixed(2) : null;
+    // Dated (EIA) henger etter: sammenlign med fronten samme dag som EIA-prisen gjelder for.
+    var dbE = lastWith("dated_brent"), asof = dbE && dbE.dated_brent_asof ? String(dbE.dated_brent_asof).slice(0, 10) : null, sameDay = null;
+    for (var i = 0; asof && i < log.length; i++) { if (String(log[i].ts).slice(0, 10) === asof && typeof log[i].front_price === "number") { sameDay = log[i]; break; } }
+    var prem = (typeof datedNow === "number" && sameDay) ? +(datedNow - sameDay.front_price).toFixed(2) : null;
     var bd = lastWith("brent_dubai_monthly");
     var d = String(e.ts || "").slice(0, 10);
     var curve = (decChg === null) ? "ukjent" : decChg >= 0.5 ? "løfter seg" : decChg <= -0.5 ? "faller tilbake" : "~flat";
@@ -428,9 +432,9 @@
       "<strong class='k'>Status nå (auto, per " + d + "):</strong>" +
       "<ul style='margin:8px 0 0'>" +
         "<li><strong class='k'>Jun-27 " + f(junNow) + "</strong>" + (decChg !== null ? " — " + sg(decChg) + " siden første logg (" + f(junFirst) + ")" : "") + " → lange enden " + curve + "</li>" +
-        "<li><strong class='k'>Dec-26 " + f(decNow) + "</strong> — " + (e.front_code === "CBZ26" ? "er nå selve fronten (siden 1. okt 2026); sier ingenting om varighet" : "sekundær; nest fremste måned, blir front 1. okt (roll-effekt, ikke varighet)") + "</li>" +
+        "<li><strong class='k'>Dec-26 " + (typeof decNow === "number" ? f(decNow) : "utløpt") + "</strong> — " + (typeof decNow !== "number" ? "kontrakten utløp 30. okt 2026; brukes ikke lenger" : e.front_code === "CBZ26" ? "er nå selve fronten (siden 1. okt 2026); sier ingenting om varighet" : "sekundær; nest fremste måned, blir front 1. okt (roll-effekt, ikke varighet)") + "</li>" +
         "<li><strong class='k'>M1–M2 " + (typeof mNow === "number" ? sg(mNow) + " $" : "N/A") + "</strong> — " + (mOk ? "over" : "under") + " +$1,50</li>" +
-        "<li><strong class='k'>Dated Brent " + f(datedNow) + "</strong>" + (prem !== null ? " (" + sg(prem) + " vs front)" : "") + " · Brent–Dubai " + (bd ? sg(bd.brent_dubai_monthly) + " $ (" + (bd.brent_dubai_period || "") + ")" : "N/A") + "</li>" +
+        "<li><strong class='k'>Dated Brent " + f(datedNow) + "</strong>" + (prem !== null ? " (" + sg(prem) + " vs front samme dag, " + asof + ")" : "") + " · Brent–Dubai " + (bd ? sg(bd.brent_dubai_monthly) + " $ (" + (bd.brent_dubai_period || "") + ")" : "N/A") + "</li>" +
       "</ul>" +
       "<span style='display:block;margin-top:8px'>Lesning: " + read + " Oppdateres automatisk fra feeden.</span>";
   }

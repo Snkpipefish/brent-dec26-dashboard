@@ -191,7 +191,7 @@
         <table class="kv">
           <tr><td>Oljepris nå (fremste kontrakt) <span class="sub" id="q2frontcode"></span></td><td id="q2front">—</td></tr>
           <tr><td>Fysisk olje (Dated Brent) <span class="sub" id="q2datedsub"></span></td><td id="q2dated">—</td></tr>
-          <tr><td>Fysisk minus papir <span class="sub">positivt = de som trenger olje i dag betaler mer enn papir-markedet</span></td><td id="q2prem">—</td></tr>
+          <tr><td>Fysisk minus papir <span class="sub" id="q2premsub">positivt = de som trenger olje i dag betaler mer enn papir-markedet</span></td><td id="q2prem">—</td></tr>
         </table>
       </div>
       <div class="explain">
@@ -298,7 +298,7 @@
       <dt>Terminkontrakt</dt><dd>En avtale om å kjøpe olje til en fast pris på et bestemt tidspunkt fremover. Det finnes én kontrakt per måned, flere år frem. Prisene på disse er «kurven».</dd>
       <dt>Fremste kontrakt («front»)</dt><dd>Kontrakten som leverer først, altså neste måned. Det er den prisen avisene mener når de sier «oljeprisen». Den skifter navn hver måned (CBX26 = november 2026, CBZ26 = desember 2026).</dd>
       <dt>Jun-27 (CBM27)</dt><dd>Kontrakten som leverer i juni 2027. Vårt hovedtall. Ligger langt nok frem til at dagens støy ikke slår inn, men nær nok til at markedet faktisk handler den.</dd>
-      <dt>Dec-26 (CBZ26)</dt><dd>Kontrakten for desember 2026. Fram til september var dette hovedtallet. Fra 1. oktober 2026 er den selve «fronten», så den sier ikke lenger noe om lang sikt. Derfor byttet vi til Jun-27.</dd>
+      <dt>Dec-26 (CBZ26)</dt><dd>Kontrakten for desember 2026. Fram til september var dette hovedtallet. Den var selve «fronten» i oktober og utløp 30. oktober 2026, så den finnes ikke lenger. Derfor byttet vi til Jun-27.</dd>
       <dt>Dec-27 (CBZ27)</dt><dd>Kontrakten for desember 2027. Logges fra 1. oktober 2026 for å ha historikk klar når Jun-27 selv kommer for nær fronten (våren 2027) og må byttes ut.</dd>
       <dt>M1–M2</dt><dd>Prisen på fremste kontrakt minus prisen på den neste. Positivt tall = folk betaler ekstra for olje raskt = mangel nå. Kalles også backwardation når positivt, contango når negativt.</dd>
       <dt>Dated Brent</dt><dd>Prisen på fysiske fat som skal lastes de nærmeste ukene. Papir-markedet (terminkontrakter) kan falle på en overskrift, mens fysiske fat fortsatt er dyre. Vi bruker et gratis tall fra amerikanske EIA, som ligger noen dager etter.</dd>
@@ -450,8 +450,16 @@ function render() {
   const dated = dbE ? dbE.dated_brent : null;
   $("q2dated").textContent = money(dated);
   $("q2datedsub").textContent = dbE && dbE.dated_brent_asof ? `EIA, per ${dato(dbE.dated_brent_asof)}` : "EIA";
-  const prem = (dated !== null && front !== null) ? dated - front : null;
+  // EIA-prisen henger etter (ukentlig). Sammenlign med fronten SAMME dag som
+  // EIA-prisen gjelder for, ikke dagens front (15. des-pris mot 21. des-front ga −$7,24
+  // der reell forskjell var ~0). Finnes ingen måling den dagen: vis ingenting.
+  const asof = dbE && dbE.dated_brent_asof ? String(dbE.dated_brent_asof).slice(0, 10) : null;
+  const sameDay = asof ? log.find(e => String(e.ts).slice(0, 10) === asof && typeof e.front_price === "number") : null;
+  const prem = (dated !== null && sameDay) ? dated - sameDay.front_price : null;
   $("q2prem").textContent = signed(prem);
+  $("q2premsub").textContent = sameDay
+    ? `positivt = de som trenger olje i dag betaler mer enn papir-markedet · begge priser per ${dato(asof)} (papir da: ${money(sameDay.front_price)})`
+    : `kan ikke regnes ut: ingen papir-pris logget samme dag som EIA-prisen (${asof ? dato(asof) : "ukjent dato"})`;
   if (m === null) setVerdict("q2verdict", "na", "?", "Ingen måling.");
   else if (m > CFG.mLive) setVerdict("q2verdict", "good", "✓", `Ja, det er trangt nå (over ${signed(CFG.mLive)}).`);
   else if (m > 0) setVerdict("q2verdict", "warn", "→", `Litt trangt, men presset er i ferd med å slippe.`);
