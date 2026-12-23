@@ -6231,5 +6231,67 @@
     "front_jun": 8.39,
     "front_dec27": 16.41,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-23T19:46:33Z",
+    "market_closed": false,
+    "dec26_price": null,
+    "skilling_brent": 91.12,
+    "skilling_asof": "2026-12-21T22:00:00Z",
+    "skilling_error": null,
+    "dated_brent": 93.05,
+    "dated_brent_asof": "2026-12-22",
+    "dated_brent_error": null,
+    "brent_dubai_monthly": 5.1,
+    "brent_dubai_period": "2026M11",
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": "$/bbl",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": "mb/d",
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": 11.7,
+      "unit": "mb/d",
+      "source": "english.news.cn",
+      "date": "2026-12-23",
+      "age_days": 0,
+      "sentence": "According to Kpler data cited by the BBC, oil flows through the Strait of Hormuz averaged about 11.7 million barrels per day over the latest month for which data were available, equivalent to roughly 68 percent of pre-conflict levels and slightly below the previous month's average.",
+      "url": "https://english.news.cn/20261223/318e931d67e14ea2b1e4a03e16d5266f/c.html"
+    },
+    "dec26_source": null,
+    "dec26_error": "kontrakten er utløpt (30. okt 2026) – hentes ikke lenger",
+    "dec26_crosscheck_ok": null,
+    "jun27_price": 83.31,
+    "dec27_price": 76.19,
+    "front_code": "CBG27",
+    "front_price": 90.64,
+    "m1_m2": 2.18,
+    "front_dec": null,
+    "front_jun": 7.33,
+    "front_dec27": 14.45,
+    "suspect_stale": false
   }
 ]
