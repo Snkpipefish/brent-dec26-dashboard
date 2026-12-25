@@ -6355,5 +6355,68 @@
     "front_jun": 7.84,
     "front_dec27": 14.81,
     "suspect_stale": false
+  },
+  {
+    "ts": "2026-12-25T19:46:32Z",
+    "market_closed": true,
+    "market_closed_reason": "helligdag (2026-12-25)",
+    "dec26_price": null,
+    "dec26_source": null,
+    "dec26_error": null,
+    "dec26_crosscheck_ok": null,
+    "skilling_brent": null,
+    "skilling_asof": null,
+    "skilling_error": null,
+    "dated_brent": null,
+    "dated_brent_asof": null,
+    "dated_brent_error": null,
+    "brent_dubai_monthly": null,
+    "brent_dubai_period": null,
+    "brent_dubai_error": null,
+    "forties": {
+      "value": null,
+      "unit": null,
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "efs_news": {
+      "value": null,
+      "unit": null,
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "iran_loadings": {
+      "value": null,
+      "unit": null,
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "hormuz_flows": {
+      "value": null,
+      "unit": null,
+      "source": null,
+      "date": null,
+      "age_days": null,
+      "sentence": null,
+      "url": null
+    },
+    "jun27_price": null,
+    "dec27_price": null,
+    "front_code": null,
+    "front_price": null,
+    "m1_m2": null,
+    "front_dec": null,
+    "front_jun": null,
+    "front_dec27": null,
+    "suspect_stale": false
   }
 ]
